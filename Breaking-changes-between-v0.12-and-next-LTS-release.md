@@ -2,7 +2,7 @@
 
 ## How is this list compiled?
 
-This documents lists breaking changes, or potentially breaking changes, when
+This document lists breaking changes, or potentially breaking changes, when
 upgrading from Node.js v0.12 to the next LTS release that will come from the
 converged repository between Node.js and io.js. It has been compiled from the
 following sources:
