@@ -37,7 +37,7 @@ See https://github.com/nodejs/node/issues/20 for more details.
 
 See https://github.com/nodejs/io.js/commit/faa687b4be2cea71c545cc1bec631c164b608acd
 
-### Array.values
+### Array.values() has been removed
 
 See https://github.com/nodejs/node/issues/52
 
