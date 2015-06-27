@@ -86,7 +86,7 @@ be created and returned.
 
 Pull request: [nodejs/io.js#1937](https://github.com/nodejs/io.js/pull/1937)
 
-### http: Use `finish` instead of `prefinish` in `_http_server.js`
+### http: Use `'finish'` instead of `'prefinish'` when ending a response
 
 The switch to `'finish'` is intended to prevent the socket being detached from
 the response until after the data is actually sent to the other side.
