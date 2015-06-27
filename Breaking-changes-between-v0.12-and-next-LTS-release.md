@@ -62,10 +62,6 @@ See https://github.com/nodejs/io.js/pull/1937.
 
 See https://github.com/nodejs/io.js/pull/1411
 
-### url: significantly improve the performance of the url module
-
-Not sure if it actually breaks anything. See github.com/nodejs/io.js/pull/1561.
-
 ### assert: check object prototype in `deepEqual`
 
 See https://github.com/nodejs/io.js/pull/621.
