@@ -1,72 +1,110 @@
 # Breaking changes between v0.12 and next LTS release
 
-## How the list of breaking changes was compiled
+## How is this list compiled?
 
 This documents lists breaking changes, or potentially breaking changes, when
-upgrading from v0.12 to the next LTS release that will come from the converged
-repository between Node.js and io.js. It has been compiled from the following
-sources:
+upgrading from Node.js v0.12 to the next LTS release that will come from the
+converged repository between Node.js and io.js. It has been compiled from the
+following sources:
 
-* [Issues in the convergence repository representing ports of changes from
-joyent/node to nodejs/node, which was based off of nodejs/io.js, that were
-not merged](https://github.com/nodejs/node/issues?utf8=✓&q=is%3Aissue+label%3Apull-from-
-joyent-node).
+* Issues in the convergence repository (**nodejs/node**) representing ports of
+changes from **joyent/node** to **nodejs/node** that were not merged:
+<https://github.com/nodejs/node/issues?utf8=✓&q=is%3Aissue+label%3Apull-from-joyent-node>.
 
-* [The document that describes breaking changes between io.js
-releases](https://github.com/nodejs/io.js/wiki/Breaking-Changes).
+* The document that describes breaking changes between io.js
+releases: <https://github.com/nodejs/io.js/wiki/Breaking-Changes>.
 
-* [The list of issues/PRs in nodejs/io.js that were considered as needing a major
+* Issues and PRs in **nodejs/io.js** that were considered as needing a major
 version bump according to
-semver](https://github.com/nodejs/io.js/issues?utf8=✓&q=label%3Asemver-
-major+).
+semver <https://github.com/nodejs/io.js/issues?utf8=✓&q=label%3Asemver-
+major+>.
 
-* The document that describes [API changes in V8](https://docs.google.com/document/d/1g8JFi8T_oAE_7uAri7Njtig7fKaPDfotU6huOa1alds/edit).
+* The document that describes API changes in V8:
+<https://docs.google.com/document/d/1g8JFi8T_oAE_7uAri7Njtig7fKaPDfotU6huOa1alds/edit>.
 
-## The actual list of breaking changes
+## Breaking changes
 
-### RC4 disabled from the list of ciphers
+### tls: RC4 disabled from the list of ciphers
 
-See https://github.com/nodejs/io.js/pull/826. Potentially mitigated if https://github.com/nodejs/node/issues/39
+RC4 is now considered insecure and has been removed from the list of default
+ciphers for TLS servers. Use the `ciphers` option when starting a new TLS server
+to supply an alternative list.
+
+Pull request: [nodejs/io.js#826](https://github.com/nodejs/io.js/pull/826)
+
+Potentially mitigated if [nodejs/node#39](https://github.com/nodejs/node/issues/39)
 is merged.
 
-### SSLv2/SSLv3 support removed
+### tls: SSLv2 and SSLv3 support removed
 
-See https://github.com/nodejs/node/issues/20 for more details.
+Both SSLv2 and SSLv3 are now considered too insecure for general use and have
+been disabled at compile-time.
 
-### url.resolve with URLs with trailing '.' or '..'
+Pull requests:
 
-See https://github.com/nodejs/io.js/commit/faa687b4be2cea71c545cc1bec631c164b608acd
+* [nodejs/io.js#290](https://github.com/nodejs/io.js/pull/290)
+* [nodejs/io.js#315](https://github.com/nodejs/io.js/pull/315)
 
-### Array.values() has been removed
+Convergence discussion: [nodejs/node#20](https://github.com/nodejs/node/issues/20)
 
-See https://github.com/nodejs/node/issues/52
+### url: url.resolve() with URLs with trailing '.' or '..'
+
+**NOTE: This probably doesn't belong in here since it also landed in 0.10**
+
+Pull request: [nodejs/io.js#278](https://github.com/nodejs/io.js/pull/278)
+
+### lang: Array.values() has been removed
+
+`Array.values()` came from an unofficial release of V8 and has since been
+removed pending further work on conformance with the spec. Instead of continuing
+to float a patch on top of V8, io.js and the converged repository are currently
+without support for it.
+
+Convergence discussion: [nodejs/node#52](https://github.com/nodejs/node/issues/52)
 
 ### os: remove trailing slash from os.tmpdir()
 
-See https://github.com/nodejs/io.js/pull/747
+Provides consistency across platforms, no call to `os.tmpdir()` returns a
+trailing slash.
+
+Pull request: [nodejs/io.js#747](https://github.com/nodejs/io.js/pull/747)
 
 ### dgram: do not emit error for failed DNS lookups in send()
 
-https://github.com/nodejs/io.js/pull/1796
+When `send()` is supplied with a callback, it will no longer emit the `'error'`
+event when an error occurs and instead pass the error to the callback.
+Previously the behavior was to do _both_.
 
-### Buffer.concat changes
+Pull request: [nodejs/io.js#1796](https://github.com/nodejs/io.js/pull/1796)
 
-Through 2.x, if Buffer.concat is invoked with a single element array, then it
-will simply return the first element from it. But, starting from 3.0.0,
+### buffer: Buffer.concat() changes
+
+Through 2.x, if `Buffer.concat()` is invoked with a single element array, then
+it will simply return the first element from it. But, starting from 3.0.0,
 irrespective of the number of elements in the array, a new Buffer object will
 be created and returned.
 
-See https://github.com/nodejs/io.js/pull/1937.
+Pull request: [nodejs/io.js#1937](https://github.com/nodejs/io.js/pull/1937)
 
 ### http: Use `finish` instead of `prefinish` in `_http_server.js`
 
-See https://github.com/nodejs/io.js/pull/1411
+The switch to `'finish'` is intended to prevent the socket being detached from
+the response until after the data is actually sent to the other side.
 
-### assert: check object prototype in `deepEqual`
+Pull request: [nodejs/io.js#1411](https://github.com/nodejs/io.js/pull/1411)
 
-See https://github.com/nodejs/io.js/pull/621.
+Commit: [nodejs/io.js/6020d2a2fb](https://github.com/nodejs/io.js/commit/6020d2a2fb75de6766c807864fa8f1c0fba88ec9)
 
-### V8 version upgraded to 4.3, possibly 4.4
+### assert: check object prototype in `assert.deepEqual()`
+
+Previously, `deepEqual()` would not compare prototypes of the two objects,
+although it would check the `prototype` properties of the objects if it exists.
+Now, `deepEqual()` uses `Object.getPrototypeOf()` to fetch and compare
+prototypes, failing the assertion if they are not the same (`!==`).
+
+Pull request: [nodejs/io.js#621](https://github.com/nodejs/io.js/pull/621)
+
+### V8 version upgraded to 4.4
 
 #### Potentially breaking changes from 3.28 to 3.29
 
@@ -130,3 +168,7 @@ Use v8::Isolate::IdleNotificationDeadline instead.
 ##### Rename UniquePersistent to Global and give it full move semantics: https://codereview.chromium.org/980173003 and https://codereview.chromium.org/978783002
 
 ##### Convert all APIs that can fail due to exceptions to return Maybe<> or MaybeLocal<> and take a Context argument: https://code.google.com/p/v8/issues/detail?id=3929
+
+#### Breaking changes from 4.3 to 4.4
+
+***TODO***
