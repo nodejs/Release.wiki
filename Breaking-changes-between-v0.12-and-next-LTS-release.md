@@ -49,8 +49,6 @@ Convergence discussion: [nodejs/node#20](https://github.com/nodejs/node/issues/2
 
 ### url: url.resolve() with URLs with trailing '.' or '..'
 
-**NOTE: This probably doesn't belong in here since it also landed in 0.10**
-
 Pull request: [nodejs/io.js#278](https://github.com/nodejs/io.js/pull/278)
 
 ### lang: Array.values() has been removed
