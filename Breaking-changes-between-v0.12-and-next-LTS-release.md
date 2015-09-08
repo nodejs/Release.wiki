@@ -7,16 +7,16 @@ upgrading from Node.js v0.12 to the next LTS release that will come from the
 converged repository between Node.js and io.js. It has been compiled from the
 following sources:
 
-* Issues in the convergence repository (**nodejs/node**) representing ports of
+* Issues in the convergence repository (**nodejs/node-convergence-archive**) representing ports of
 changes from **joyent/node** to **nodejs/node** that were not merged:
-<https://github.com/nodejs/node/issues?utf8=✓&q=is%3Aissue+label%3Apull-from-joyent-node>.
+<https://github.com/nodejs/node-convergence-archive/issues?utf8=✓&q=is%3Aissue+label%3Apull-from-joyent-node>.
 
 * The document that describes breaking changes between io.js
-releases: <https://github.com/nodejs/io.js/wiki/Breaking-Changes>.
+releases: <https://github.com/nodejs/node/wiki/Breaking-Changes>.
 
-* Issues and PRs in **nodejs/io.js** that were considered as needing a major
+* Issues and PRs in **nodejs/node** that were considered as needing a major
 version bump according to
-semver <https://github.com/nodejs/io.js/issues?utf8=✓&q=label%3Asemver-
+semver <https://github.com/nodejs/node/issues?utf8=✓&q=label%3Asemver-
 major+>.
 
 * The document that describes API changes in V8:
@@ -30,9 +30,9 @@ RC4 is now considered insecure and has been removed from the list of default
 ciphers for TLS servers. Use the `ciphers` option when starting a new TLS server
 to supply an alternative list.
 
-Pull request: [nodejs/io.js#826](https://github.com/nodejs/io.js/pull/826)
+Pull request: [nodejs/node#826](https://github.com/nodejs/node/pull/826)
 
-Potentially mitigated if [nodejs/node#39](https://github.com/nodejs/node/issues/39)
+Potentially mitigated if [nodejs/node-convergence-archive#39](https://github.com/nodejs/node-convergence-archive/issues/39)
 is merged.
 
 ### tls: SSLv2 and SSLv3 support removed
@@ -42,14 +42,14 @@ been disabled at compile-time.
 
 Pull requests:
 
-* [nodejs/io.js#290](https://github.com/nodejs/io.js/pull/290)
-* [nodejs/io.js#315](https://github.com/nodejs/io.js/pull/315)
+* [nodejs/node#290](https://github.com/nodejs/node/pull/290)
+* [nodejs/node#315](https://github.com/nodejs/node/pull/315)
 
-Convergence discussion: [nodejs/node#20](https://github.com/nodejs/node/issues/20)
+Convergence discussion: [nodejs/node#20](https://github.com/nodejs/node-convergence-archive/issues/20)
 
 ### url: url.resolve() with URLs with trailing '.' or '..'
 
-Pull request: [nodejs/io.js#278](https://github.com/nodejs/io.js/pull/278)
+Pull request: [nodejs/node#278](https://github.com/nodejs/node/pull/278)
 
 ### lang: Array.values() has been removed
 
@@ -58,14 +58,14 @@ removed pending further work on conformance with the spec. Instead of continuing
 to float a patch on top of V8, io.js and the converged repository are currently
 without support for it.
 
-Convergence discussion: [nodejs/node#52](https://github.com/nodejs/node/issues/52)
+Convergence discussion: [nodejs/node-convergence-archive#52](https://github.com/nodejs/node-convergence-archive/issues/52)
 
 ### os: remove trailing slash from os.tmpdir()
 
 Provides consistency across platforms, no call to `os.tmpdir()` returns a
 trailing slash.
 
-Pull request: [nodejs/io.js#747](https://github.com/nodejs/io.js/pull/747)
+Pull request: [nodejs/node#747](https://github.com/nodejs/node/pull/747)
 
 ### dgram: do not emit error for failed DNS lookups in send()
 
@@ -73,7 +73,7 @@ When `send()` is supplied with a callback, it will no longer emit the `'error'`
 event when an error occurs and instead pass the error to the callback.
 Previously the behavior was to do _both_.
 
-Pull request: [nodejs/io.js#1796](https://github.com/nodejs/io.js/pull/1796)
+Pull request: [nodejs/node#1796](https://github.com/nodejs/node/pull/1796)
 
 ### buffer: Buffer.concat() changes
 
@@ -82,16 +82,16 @@ it will simply return the first element from it. But, starting from 3.0.0,
 irrespective of the number of elements in the array, a new Buffer object will
 be created and returned.
 
-Pull request: [nodejs/io.js#1937](https://github.com/nodejs/io.js/pull/1937)
+Pull request: [nodejs/node#1937](https://github.com/nodejs/node/pull/1937)
 
 ### http: Use `'finish'` instead of `'prefinish'` when ending a response
 
 The switch to `'finish'` is intended to prevent the socket being detached from
 the response until after the data is actually sent to the other side.
 
-Pull request: [nodejs/io.js#1411](https://github.com/nodejs/io.js/pull/1411)
+Pull request: [nodejs/node#1411](https://github.com/nodejs/node/pull/1411)
 
-Commit: [nodejs/io.js/6020d2a2fb](https://github.com/nodejs/io.js/commit/6020d2a2fb75de6766c807864fa8f1c0fba88ec9)
+Commit: [nodejs/node/6020d2a2fb](https://github.com/nodejs/node/commit/6020d2a2fb75de6766c807864fa8f1c0fba88ec9)
 
 ### assert: check object prototype in `assert.deepEqual()`
 
@@ -100,7 +100,7 @@ although it would check the `prototype` properties of the objects if it exists.
 Now, `deepEqual()` uses `Object.getPrototypeOf()` to fetch and compare
 prototypes, failing the assertion if they are not the same (`!==`).
 
-Pull request: [nodejs/io.js#621](https://github.com/nodejs/io.js/pull/621)
+Pull request: [nodejs/node#621](https://github.com/nodejs/node/pull/621)
 
 ### V8 version upgraded to 4.4
 
