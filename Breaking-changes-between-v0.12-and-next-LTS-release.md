@@ -102,7 +102,7 @@ prototypes, failing the assertion if they are not the same (`!==`).
 
 Pull request: [nodejs/node#621](https://github.com/nodejs/node/pull/621)
 
-### V8 version upgraded to 4.4
+### V8 version upgraded to 4.5
 
 #### Potentially breaking changes from 3.28 to 3.29
 
@@ -168,5 +168,9 @@ Use v8::Isolate::IdleNotificationDeadline instead.
 ##### Convert all APIs that can fail due to exceptions to return Maybe<> or MaybeLocal<> and take a Context argument: https://code.google.com/p/v8/issues/detail?id=3929
 
 #### Breaking changes from 4.3 to 4.4
+
+***TODO***
+
+#### Breaking changes from 4.4 to 4.5
 
 ***TODO***
