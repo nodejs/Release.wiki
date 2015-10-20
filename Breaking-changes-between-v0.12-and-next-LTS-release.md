@@ -28,12 +28,13 @@ major+>.
 
 RC4 is now considered insecure and has been removed from the list of default
 ciphers for TLS servers. Use the `ciphers` option when starting a new TLS server
-to supply an alternative list.
+to supply an alternative list or the `--tls-cipher-list` command line switch to
+supply an alternative default cipher list.
 
-Pull request: [nodejs/node#826](https://github.com/nodejs/node/pull/826)
+Pull requests: 
 
-Potentially mitigated if [nodejs/node-convergence-archive#39](https://github.com/nodejs/node-convergence-archive/issues/39)
-is merged.
+* [nodejs/node#826](https://github.com/nodejs/node/pull/826)
+* [nodejs/node#2412](https://github.com/nodejs/node/pull/2412)
 
 ### tls: SSLv2 and SSLv3 support removed
 
