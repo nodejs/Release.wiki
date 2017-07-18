@@ -24,4 +24,4 @@ Due to the month of October having 5 Tuesdays I've scheduled a minor release. Th
 
 ## Q4 2017 Carbon (8.x) Release Schedule
 
-**Coming Soon**
+*Coming Soon*
