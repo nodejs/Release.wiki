@@ -6,8 +6,18 @@ Date | Release
 ------------ | -------
 July 18th | v6.11.2-rc 
 August 1st | v6.11.2
-August 15th | v6.12.0-rc
-September 5th | v6.12.0
+August 15th | v6.11.3-rc
+September 5th | v6.11.3
+September 19th | v6.11.4-rc
 
-due to the month of August having 5 Tuesdays I've scheduled a minor release. This allows for a 3 week r.c., similar to what we did for v6.11.0.
+## Q4 2017 Boron (6.x) Release Schedule
+Date | Release
+------------ | -------
+October 3rd | v6.11.4
+October 17th | v6.12.0-rc
+November 7th | v6.12.0
+November 21 | v6.12.1-rc
+December 5th | v6.12.1
+December 19th | v6.12.2-rc
 
+Due to the month of October having 5 Tuesdays I've scheduled a minor release. This allows for a 3 week r.c., similar to what we did for v6.11.0.
