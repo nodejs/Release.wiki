@@ -1,15 +1,3 @@
-## Q3 2017 Boron (6.x) Release Schedule
-
-For Q3 of 2017 there will be an Active LTS release for Boron (6.x) on the first Tuesday of every month. A new r.c. will come out on the third Tuesday of each month. These dates are subject to change, but we will do our best to honor them!
-
-Date | Release
------------- | -------
-July 18th | v6.11.2-rc 
-August 1st | v6.11.2
-August 15th | v6.11.3-rc
-September 5th | v6.11.3
-September 19th | v6.11.4-rc
-
 ## Q4 2017 Boron (6.x) Release Schedule
 Date | Release
 ------------ | -------
@@ -24,4 +12,33 @@ Due to the month of October having 5 Tuesdays I've scheduled a minor release. Th
 
 ## Q4 2017 Carbon (8.x) Release Schedule
 
-*Coming Soon*
+Date | Release
+------------ | -------
+October 31st | v8.9.0
+November 21 | v8.9.1-rc
+December 5th | v8.9.1
+December 19th | v8.9.2-rc
+
+## Q1 2018 Carbon (8.x) Release Schedule
+
+Date | Release
+------------ | -------
+January 3rd | v8.9.2
+January 17th | v8.10.0-rc
+February 7th | v8.10.0
+February 21st | v8.10.1-rc
+March 7th | v8.10.1
+March 21st | v8.10.2-rc
+April 4th | v8.10.2
+
+## Q1 2018 Boron (6.x) Release Schedule
+
+Date | Release
+------------ | -------
+January 3st | v6.12.2
+January 17th | v6.12.3-rc
+February 7th | v6.12.3
+February 21st | v6.12.4-rc
+March 7th | v6.12.4
+March 21st |v6.12.5-rc
+April 4th | v6.12.5 
