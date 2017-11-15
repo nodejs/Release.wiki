@@ -15,15 +15,16 @@ Due to the month of October having 5 Tuesdays I've scheduled a minor release. Th
 Date | Release
 ------------ | -------
 October 31st | v8.9.0
-November 21 | v8.9.1-rc
-December 5th | v8.9.1
-December 19th | v8.9.2-rc
+November 7th | v8.9.1
+November 21 | v8.9.2-rc
+December 5th | v8.9.2
+December 19th | v8.9.3-rc
 
 ## Q1 2018 Carbon (8.x) Release Schedule
 
 Date | Release
 ------------ | -------
-January 3rd | v8.9.2
+January 3rd | v8.9.3
 January 17th | v8.10.0-rc
 February 7th | v8.10.0
 February 21st | v8.10.1-rc
