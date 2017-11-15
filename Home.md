@@ -20,18 +20,6 @@ November 21 | v8.9.2-rc
 December 5th | v8.9.2
 December 19th | v8.9.3-rc
 
-## Q1 2018 Carbon (8.x) Release Schedule
-
-Date | Release
------------- | -------
-January 3rd | v8.9.3
-January 17th | v8.10.0-rc
-February 7th | v8.10.0
-February 21st | v8.10.1-rc
-March 7th | v8.10.1
-March 21st | v8.10.2-rc
-April 4th | v8.10.2
-
 ## Q1 2018 Boron (6.x) Release Schedule
 
 Date | Release
@@ -43,3 +31,15 @@ February 21st | v6.12.4-rc
 March 7th | v6.12.4
 March 21st |v6.12.5-rc
 April 4th | v6.12.5 
+
+## Q1 2018 Carbon (8.x) Release Schedule
+
+Date | Release
+------------ | -------
+January 3rd | v8.9.3
+January 17th | v8.10.0-rc
+February 7th | v8.10.0
+February 21st | v8.10.1-rc
+March 7th | v8.10.1
+March 21st | v8.10.2-rc
+April 4th | v8.10.2
