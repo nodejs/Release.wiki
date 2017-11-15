@@ -8,7 +8,7 @@ November 21 | v6.12.1-rc
 December 5th | v6.12.1
 December 19th | v6.12.2-rc
 
-Due to the month of October having 5 Tuesdays I've scheduled a minor release. This allows for a 3 week r.c., similar to what we did for v6.11.0.
+Due to the month of October having 5 Tuesdays there is minor release scheduled. This allows for a 3 week r.c., similar to what was done for v6.11.0.
 
 ## Q4 2017 Carbon (8.x) Release Schedule
 
