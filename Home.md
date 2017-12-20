@@ -6,7 +6,7 @@ October 17th | v6.12.0-rc
 November 7th | v6.12.0
 November 21 | v6.12.1-rc
 December 5th | v6.12.1
-December 8th  | v6.12.2 *security release*
+December 8th  | v6.12.2 *(security release)*
 December 19th | v6.12.3-rc
 
 Due to the month of October having 5 Tuesdays there is minor release scheduled. This allows for a 3 week r.c., similar to what was done for v6.11.0.
@@ -19,7 +19,7 @@ October 31st | v8.9.0
 November 7th | v8.9.1
 November 21 | v8.9.2-rc
 December 5th | v8.9.2
-December 8th | v8.9.3 *security release*
+December 8th | v8.9.3 *(security release)*
 December 19th | v8.9.4-rc
 
 ## Q1 2018 Boron (6.x) Release Schedule
