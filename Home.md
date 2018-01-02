@@ -26,7 +26,7 @@ December 19th | v8.9.4-rc
 
 Date | Release
 ------------ | -------
-January 3st | v6.12.3
+January 3rd | v6.12.3
 January 17th | v6.12.4-rc
 February 7th | v6.12.4
 February 21st | v6.12.5-rc
