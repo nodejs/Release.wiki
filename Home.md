@@ -26,22 +26,22 @@ December 19th | v8.9.4-rc
 
 Date | Release
 ------------ | -------
-January 3rd | v6.12.3
-January 17th | v6.12.4-rc
-February 7th | v6.12.4
-February 21st | v6.12.5-rc
-March 7th | v6.12.5
-March 21st |v6.12.6-rc
-April 4th | v6.12.6 
+January 2nd | v6.12.3
+January 16th | v6.12.4-rc
+February 6th | v6.12.4
+February 20th | v6.12.5-rc
+March 6th | v6.12.5
+March 20th |v6.12.6-rc
+April 3rd | v6.12.6 
 
 ## Q1 2018 Carbon (8.x) Release Schedule
 
 Date | Release
 ------------ | -------
-January 3rd | v8.9.4
-January 17th | v8.10.0-rc
-February 7th | v8.10.0
-February 21st | v8.10.1-rc
-March 7th | v8.10.1
-March 21st | v8.10.2-rc
-April 4th | v8.10.2
+January 2nd | v8.9.4
+January 16th | v8.10.0-rc
+February 6th | v8.10.0
+February 20th | v8.10.1-rc
+March 6th | v8.10.1
+March 20th | v8.10.2-rc
+April 3rd | v8.10.2
