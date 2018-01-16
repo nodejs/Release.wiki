@@ -3,12 +3,12 @@
 Date | Release
 ------------ | -------
 January 2nd | v6.12.3
-January 23rd | v6.12.4-rc
-February 13th | v6.12.4
-February 20th | v6.12.5-rc
-March 6th | v6.12.5
-March 20th |v6.12.6-rc
-April 3rd | v6.12.6 
+January 23rd | v6.13.0-rc
+February 13th | v6.13.0
+February 20th | v6.13.1-rc
+March 6th | v6.13.1
+March 20th |v6.13.2-rc
+April 3rd | v6.13.2 
 
 ## Q1 2018 Carbon (8.x) Release Schedule
 
