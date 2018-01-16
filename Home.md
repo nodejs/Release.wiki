@@ -3,8 +3,8 @@
 Date | Release
 ------------ | -------
 January 2nd | v6.12.3
-January 16th | v6.12.4-rc
-February 6th | v6.12.4
+January 23rd | v6.12.4-rc
+February 13th | v6.12.4
 February 20th | v6.12.5-rc
 March 6th | v6.12.5
 March 20th |v6.12.6-rc
@@ -15,8 +15,8 @@ April 3rd | v6.12.6
 Date | Release
 ------------ | -------
 January 2nd | v8.9.4
-January 16th | v8.10.0-rc
-February 6th | v8.10.0
+January 23th | v8.10.0-rc
+February 13th | v8.10.0
 February 20th | v8.10.1-rc
 March 6th | v8.10.1
 March 20th | v8.10.2-rc
