@@ -16,8 +16,6 @@ Date | Release
 ------------ | -------
 January 2nd | v8.9.4
 January 23th | v8.10.0-rc
-February 13th | v8.10.0
-February 20th | v8.10.1-rc
-March 6th | v8.10.1
-March 20th | v8.10.2-rc
-April 3rd | v8.10.2
+March 6th | v8.10.0
+March 20th | v8.10.1-rc
+April 3rd | v8.10.1
