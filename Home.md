@@ -3,8 +3,8 @@
 Date | Release | Releaser
 ------------ | ------- | -------
 Nov 20th      | v8.13.0 | @MylesBorins prepared by @BethGriggs
-Dec 4th        | v8.13.1-rc | @BethGriggs
-Dec 18th      | v8.13.1 | @BethGriggs
+Dec 4th        | v8.14.1-rc | @BethGriggs
+Dec 18th      | v8.14.1 | @BethGriggs
 
 At the end of Q4 8.x moves to maintenance mode
 
