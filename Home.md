@@ -21,7 +21,7 @@ Dec 26th      | v10.14.3-rc | @codebytere
 Date | Release | Releaser
 ------------ | ------- | -------
 Jan 8th         | v10.14.3 | @codebytere
-Jan 22nd      | v10.14.4-rc | TBD
+Jan 22nd      | v10.14.4-rc | @BethGriggs
 Feb 5th         | v10.14.4 | TBD
 Feb 19th       | v10.14.5-rc | TBD
 Mar 5th        |  v10.14.5 | TBD
