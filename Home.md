@@ -14,15 +14,14 @@ Date | Release | Releaser
 ------------ | ------- | -------
 Nov 27th      | v10.14.2-rc | @MylesBorins prepared by @codebytere
 Dec 11th       | v10.14.2 | @MylesBorins prepared by @codebytere
-Dec 26th      | v10.14.3-rc | @codebytere
 
 ## Q1 2019 Dubnium (10.x) Release Schedule
 
 Date | Release | Releaser
 ------------ | ------- | -------
-Jan 8th         | v10.14.3 | @codebytere
-Jan 22nd      | v10.14.4-rc | @BethGriggs
-Feb 5th         | v10.14.4 | TBD
-Feb 19th       | v10.14.5-rc | TBD
-Mar 5th        |  v10.14.5 | TBD
-Mar 19th      |  v10.15.0-rc | TBD
+Jan 8th         | v10.15.1-rc | @codebytere
+Jan 22nd      | v10.15.1 | @BethGriggs
+Feb 5th         | v10.15.2-rc | TBD
+Feb 19th       | v10.15.2 | TBD
+Mar 5th        |  v10.16.0-rc | TBD
+Mar 26th      |  v10.16.0 | TBD
