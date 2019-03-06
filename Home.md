@@ -6,8 +6,8 @@ Jan 15th         | v10.15.1-rc | @codebytere
 Jan 29nd      | v10.15.1 | @codebytere
 Feb 12th         | v10.15.3-rc | @BethGriggs
 Mar 5th       | v10.15.3 | @BethGriggs
-Mar 12th        |  v10.16.0-rc | @MylesBorins
-Apr 2nd     |  v10.16.0 | @MylesBorins
+Mar 19th        |  v10.16.0-rc | @MylesBorins
+Apr 9nd     |  v10.16.0 | @MylesBorins
 
 ## Q2 2019 Dubnium (10.x) Release Schedule  (DRAFT)
 
