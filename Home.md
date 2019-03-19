@@ -1,8 +1,9 @@
 ## Q1 2019 Boron (6.x) Release Schedule
 
-Date       |  Release   | Releaser
------------| -----------| -------
-April 2nd  | v6.17.1    | @bethgriggs
+Date       |  Release    | Releaser
+-----------| ------------| -------
+April 2nd  | v6.17.1     | @bethgriggs
+April 30th | END OF LIFE | N/A
 
 ## Q2 2019 Carbon (8.x) Release Schedule
 
