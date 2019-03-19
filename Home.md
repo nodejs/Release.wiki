@@ -12,7 +12,7 @@ Date       |  Release   | Releaser
 March 26th | v8.16.0-rc | @MylesBorins
 April 16th | v8.16.0    | @MylesBorins
 
-## Q2 2019 Dubnium (10.x) Release Schedule
+## Q2 2019 Dubnium (10.x) Release Schedule (DRAFT)
 
 Date       |  Release   | Releaser
 -----------| -----------| -------
