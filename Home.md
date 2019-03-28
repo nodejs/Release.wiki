@@ -22,3 +22,7 @@ May 14th   | v10.16.1-rc |
 May 24th   | v10.16.1    | 
 June 11th  | v10.16.2-rc |
 June 25th  | v10.16.2    | 
+
+## Current (11.x) Release Schedule
+
+See https://github.com/nodejs/Release/issues/397
