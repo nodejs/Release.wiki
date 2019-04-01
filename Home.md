@@ -26,3 +26,7 @@ June 25th  | v10.16.2    |
 ## Current (11.x) Release Schedule
 
 See https://github.com/nodejs/Release/issues/397
+
+## Next (12.x) Release Schedule
+
+See https://github.com/nodejs/Release#release-schedule
