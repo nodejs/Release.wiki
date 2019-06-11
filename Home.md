@@ -16,6 +16,12 @@ June 4th   | v10.16.1-rc | @BethGriggs
 June 18th  | v10.16.1    | @BethGriggs
 June 25th  | TBD         | (Security WG)
 July 2nd   | v10.16.2-rc | @MylesBorins
+July 16th  | v10.16.2-rc | @MylesBorins
+August 6th | v10.17.0-rc | 
+August 27th| v10.17.0    | 
+Sept 3rd   | v10.17.1-rc | 
+Sept 17th  | v10.17.1    | 
+
 
 ## Current (12.x) Release Schedule
 
