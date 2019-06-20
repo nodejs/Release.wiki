@@ -14,7 +14,7 @@ April 30th | v10.16.0-rc | @BethGriggs
 May 28th   | v10.16.0    | @BethGriggs
 June 25th  | TBD         | (Security WG)
 July 2nd   | v10.16.1-rc | @BethGriggs
-July 16th  | v10.16.1-rc | @BethGriggs
+July 16th  | v10.16.1 .  | @BethGriggs
 August 6th | v10.17.0-rc | 
 August 27th| v10.17.0    | 
 Sept 3rd   | v10.17.1-rc | 
